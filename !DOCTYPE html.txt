@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopLine - متجر منتجات الأطفال</title>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 15px;
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .product {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 15px;
+      transition: transform 0.2s;
+    }
+    .product:hover {
+      transform: scale(1.03);
+    }
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .product h3 {
+      margin: 10px 0 5px;
+      font-size: 1.2em;
+    }
+    .product p {
+      color: #333;
+      font-weight: bold;
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 8px;
+      background-color: #25D366;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      padding: 10px;
+      margin-top: 30px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>🛍️ ShopLine - منتجات تعليمية للأطفال</header>
+
+  <section class="products">
+
+    <!-- المنتج 1 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1606813907293-63d7a8b34e7b" alt="مكعبات خشبية">
+      <h3>مكعبات خشبية تعليمية</h3>
+      <p>السعر: 89 درهم</p>
+      <a class="whatsapp-btn" href="https://wa.me/212717104311?text=مرحبا، أريد طلب مكعبات خشبية تعليمية من موقع ShopLine." target="_blank">اطلب الآن</a>
+    </div>
+
+    <!-- المنتج 2 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1585827552668-1aa3c31ff6b1" alt="لعبة تركيب حيوانات">
+      <h3>لعبة تركيب الحيوانات</h3>
+      <p>السعر: 99 درهم</p>
+      <a class="whatsapp-btn" href="https://wa.me/212717104311?text=مرحبا، أريد طلب لعبة تركيب الحيوانات من موقع ShopLine." target="_blank">اطلب الآن</a>
+    </div>
+
+    <!-- المنتج 3 -->
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1629381791817-54a72de9c4d0" alt="سبورة مغناطيسية">
+      <h3>سبورة مغناطيسية للأطفال</h3>
+      <p>السعر: 120 درهم</p>
+      <a class="whatsapp-btn" href="https://wa.me/212717104311?text=مرحبا، أريد طلب سبورة مغناطيسية للأطفال من موقع ShopLine." target="_blank">اطلب الآن</a>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 ShopLine | كل الحقوق محفوظة
+  </footer>
+
+</body>
+</html>
